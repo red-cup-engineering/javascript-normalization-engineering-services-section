@@ -21,7 +21,8 @@
     "@red-cup-engineering/semiotic-content-address-system": "^0.1.7 || 0.1.8-dev.0"
   },
   "scripts": {
-    "check": "check-package-syntax"
+    "check": "check-package-syntax",
+    "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
     "@red-cup-engineering/jsnode-package-engineering-services-section": "^0.6.2"

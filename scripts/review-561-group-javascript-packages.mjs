@@ -2,8 +2,8 @@
 import { createWriteStream, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { canonical, parse } from "@red-cup-engineering/json-codec-service";
-import { listPackageFiles, reviewJsnodePackage } from "@red-cup-engineering/review-jsnode-package-service";
+import { canonical, parse } from "@red-cup-engineering/json-engine";
+import { listPackageFiles, reviewJsnodePackage } from "./review-jsnode-package.mjs";
 
 const PRUNED_DIRECTORIES = new Set(["node_modules", "legacy", "data", ".git"]);
 
